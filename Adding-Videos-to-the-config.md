@@ -17,7 +17,7 @@ Adding Input videos to the Output Video
 
 ***
 
-### Input Video Timestamps
+### Input Video Timeranges
 
 A timerange is set with a start and end timestamp
 
