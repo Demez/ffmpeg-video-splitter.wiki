@@ -32,6 +32,6 @@ This will add onto the config folder unless you can set this to an absolute path
 
 **`$force_file_ext`** `"mkv"`
 
-This will force any output video to use this file extension
+This will force any output video to use this file extension, and adding a period to the file extension is optional
 
 ***
